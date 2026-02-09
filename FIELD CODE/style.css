@@ -1,0 +1,22 @@
+body{
+    margin:0;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    min-height: 100vh;
+}
+.log-container{
+    align-items: center;
+    background-color: antiquewhite;
+    border-radius: 4px solid white;
+    height: 450px;
+    padding: 5px;
+
+}
+    
+.log-form{
+    align-items: center;
+    
+
+
+}
